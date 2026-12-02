@@ -1,0 +1,7 @@
+{
+  "hook": "lines must match",
+  "posts": [
+    "The lines must match the total.",
+    "I typed the total by hand once. That was the bug."
+  ]
+}
